@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/DanielAlejandro-Analytics/seamline">
-    <img src="./assets/seamline.jpg" alt="Seamline: one wallpaper spanning two monitors of different sizes, lined up at the seam" width="100%">
+    <img src="./assets/seamline-banner.jpg" alt="Seamline: one wallpaper spanning two monitors of different sizes, lined up at the seam" width="100%">
   </a>
 </p>
 
