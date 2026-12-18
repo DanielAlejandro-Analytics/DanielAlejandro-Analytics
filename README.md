@@ -92,7 +92,7 @@
       <br>
       Produjo una serie de <strong>6 capítulos</strong> en la que el público votó cada giro, con jueces automáticos, reanudación ante fallos, control de duplicados y costo medido por paso. Funcionó entre noviembre y diciembre de 2026; hoy está en pausa.
       <br><br>
-      <a href="https://portafolio-dbarros.vercel.app/automatizaciones">Recorrido interactivo</a>
+      <a href="https://portafolio-dbarros.vercel.app/automatizaciones">Recorrido interactivo</a> &nbsp;·&nbsp; <a href="https://github.com/DanielAlejandro-Analytics/n8n-workflow-architecture">Código y arquitectura en GitHub</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://surtido-bice.vercel.app">
