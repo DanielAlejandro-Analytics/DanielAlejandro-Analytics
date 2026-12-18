@@ -75,7 +75,7 @@
   </tr>
 </table>
 
-## Otros proyectos en producción
+## Otros proyectos
 
 <table width="100%">
   <tr>
@@ -84,13 +84,13 @@
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/card-n8n-dark.png">
           <source media="(prefers-color-scheme: light)" srcset="./assets/card-n8n-light.png">
-          <img src="./assets/card-n8n-dark.png" alt="Fábrica automática de videos en n8n — simplificada de 37 a 25 nodos" width="100%">
+          <img src="./assets/card-n8n-dark.png" alt="Fábrica automática de videos en n8n — 6 capítulos votados por el público" width="100%">
         </picture>
       </a>
       <br><br>
       <strong><a href="https://portafolio-dbarros.vercel.app/automatizaciones">Fábrica automática de videos en n8n</a></strong>
       <br>
-      Flujos de punta a punta simplificados de <strong>37 a 25 nodos</strong>, con jueces automáticos, reanudación ante fallos, control de duplicados y costo medido por paso.
+      Produjo una serie de <strong>6 capítulos</strong> en la que el público votó cada giro, con jueces automáticos, reanudación ante fallos, control de duplicados y costo medido por paso. Funcionó entre noviembre y diciembre de 2026; hoy está en pausa.
       <br><br>
       <a href="https://portafolio-dbarros.vercel.app/automatizaciones">Recorrido interactivo</a>
     </td>
